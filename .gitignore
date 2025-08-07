@@ -1,0 +1,45 @@
+# Archivos de entorno
+.env
+
+# Configuración de XAMPP (por si accidentalmente arrastras algo)
+*.log
+*.tmp
+*.bak
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de caché
+.cache/
+*.cache
+*.gz
+*.zip
+*.rar
+
+# Directorios de IDEs/editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Archivos personales (opcional)
+*.mp4
+*.avi
+*.mov
+*.webm
+
+# Archivos temporales
+*.swp
+*.tmp
+*.log
+
+# Salidas de Screencast
+*.webm
+*.mkv
+
+# Archivos de paquetes (por si algún día agregás composer)
+vendor/
+composer.lock
+composer.phar
